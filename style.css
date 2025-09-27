@@ -1,0 +1,254 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+.operator{
+  height:50px;
+  text-align: center;
+}
+
+.operator a{
+  font-family:Tahoma;
+  margin-right: 30px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.operator button{
+  font-family:cursive;
+  width: 80px;
+  border-radius: 30px;
+  padding: 8px;
+  border:none;
+}
+
+#name{
+  margin-right: 400px;
+  margin-left: 80px;
+  margin-top:5px;
+}
+
+.operator{
+  display: flex;
+}
+.operator a{
+  text-align: center;
+  margin-top:10px;
+}
+
+
+a{
+  margin-right:10px ;
+  text-decoration: none;
+} 
+
+i{
+  padding:6px;
+  border-radius: 5px;
+  color:black;
+  font-size: 25px;  
+}
+
+i:hover{
+  color:dimgray;
+}
+
+#main-id{
+  font-family:Georgia;
+  font-size:40px;
+ 
+}
+.main-div,pre{
+  font-family: cursive;
+  font-size: 25px;
+}
+
+.Hello-Section,h1{
+  font-family:tahoma;
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+.img-tag{
+  display: flex;
+  justify-content: center;
+  
+}
+.section-rapid{
+  display: flex; 
+  justify-content: center;
+  padding: 20px;
+  border-radius: 8px;
+  border: none;
+}
+
+.main-rapid{
+  height:370px;
+  width: 350px;
+  color: black;
+  border:none;
+  margin-right: 20px;
+  border-radius: 10px;
+  background:cadetblue;
+}
+
+.hello-div{
+  height:370px;
+  width: 350px;
+  color: black;
+  border:none;
+  border-radius: 10px;
+  background: coral;
+  margin-right: 20px;
+}
+
+.hi-div{
+  height:370px;
+  width: 350px;
+  color: black;
+  border:none;
+  border-radius: 10px;
+  background: cyan;
+  margin-right: 20px;
+}
+
+.kire-div{
+  height:370px;
+  width: 350px;
+  color: black;
+  border:none;
+  border-radius: 10px;
+  background:steelblue;
+  margin-right: 20px;
+}
+
+.wow-re{
+  font-family:Arial;
+  font-size: 50px;
+  text-align: center;
+  color:darkgreen;  
+}
+
+.wow-re:hover{
+  color:tomato;
+}
+
+.x-class{
+  font-family:sans-serif;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+
+.name-class{
+  font-family:sans-serif;
+  font-size: 50px;
+  margin-bottom: 20px;
+
+}
+.ho-re{
+  font-family:sans-serif;
+  font-size: 50px;
+  margin-bottom: 20px;
+
+}
+
+.ha-re{
+  font-family:sans-serif;
+  font-size: 50px;
+  margin-bottom: 20px;
+  color: black;
+
+}
+
+.main-rapid,p{
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.kire-section{
+  display: flex;
+}
+
+
+.x-section,footer{
+  height: 400px;
+  width: 100%; 
+  position: absolute;
+  background:pink;
+  color:black;
+  font-size: 20px;
+  border-radius: 8px;
+}
+
+.x-Section,na-div{
+  display: flex;
+  justify-content: baseline;
+  margin-right: 50px;
+
+}
+.na-div{
+  margin-right: 100px;
+  line-height: 33px;
+
+}
+.ha-div{
+  margin-right: 100px;
+  line-height: 33px;
+}
+.ka-div{
+  margin-right: 100px;
+  line-height: 33px;
+
+}
+
+
+.na-div h1{
+ font-family: Verdana;
+}
+
+.ha-vai,input{
+  padding: 12px;
+  border-radius: 8px;
+  color: cornsilk;
+}
+
+.ha-vai,button{
+  padding: 10px;
+}
+
+.ha-re{
+  font-family: sans-serif;
+  color:black;
+}
+
+.dada-re{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  color: black;
+}
+
+pre{
+  font-size: 15px;
+  margin-bottom:20px;
+}
+
+.main-div button{
+  background: slateblue;
+  border: 1px sollid black;
+  color: white;
+  width: 120px;
+  border-radius: 10px;
+  border:none;
+  margin-bottom: 20px;
+  font-family:sans-serif;
+}
+
+.main-div button:hover{
+  background: tomato;
+}
